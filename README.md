@@ -1,67 +1,48 @@
-<!-- Title -->
-<h1 align="center">Hi , I'm Luis Silva <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+# Hola, soy Luis Silva
 
-<!-- Contact Me -->
-<div align="center" id="badges">
-<a href="https://www.instagram.com/luis_silva.32/">
-  <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram Badge"/>
-</a>
-<a href="www.linkedin.com/in/luissilvadev">
-  <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="Linkedin Badge"/>
-</a>
-<a href="mailto:silvavega32@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge"/>
-</a>
-</div>
+Desarrollador web frontend junior en Valledupar, Colombia. Me gusta construir interfaces claras y accesibles, y entender a las personas que las van a usar.
 
-<!-- About me -->
-I'm a passionate Frontend Developer dedicated to creating attractive and modern interfaces. I specialize in the MERN Stack and enjoy applying best design practices to enhance user experience and optimize web application performance.
+- Egresado de Ingeniería de Sistemas de la Universidad Popular del Cesar; me gradúo en marzo de 2027.
+- En mi práctica en la Contraloría General del Departamento del Cesar (feb – oct 2026) fui el único desarrollador del portal institucional en WordPress y de un sistema web de gestión de PQRSD con React, Node.js y MySQL.
+- Programo con Claude Code como asistente de IA. Los requerimientos, las decisiones técnicas, la validación con los usuarios y el despliegue son mi parte del trabajo.
+- Busco mi primer empleo como desarrollador frontend o full stack, en remoto o presencial.
 
-## 🚀 About Me
-- **Location:** Valledupar, Cesar - Colombia
-- **Currently Studying:** Systems Engineering at Universidad Popular del Cesar
-- **Experience:** Full Stack Development with React, Node.js and MongoDB
-- **Always Learning:** Continuously exploring new technologies and best practices
-- **Fun Fact:** I love designing and implementing my own designs
+## Proyectos
 
-<!-- Skills -->
-## ⚡My Skills Include
-<!--tech stack icons-->
+| Proyecto | Qué es | Tecnologías | Enlace |
+| --- | --- | --- | --- |
+| Sistema de gestión de PQRSD | Radicación y seguimiento de solicitudes ciudadanas para una entidad pública. Verificado con 151 solicitudes reales. | React, Node.js, Express, MySQL | Código privado (pertenece a la entidad). Demo con datos ficticios: próximamente |
+| Portal de la Contraloría del Cesar | Migración de 84 páginas de Joomla a WordPress, con la sección de Transparencia organizada según la Resolución 1519 de 2020. | WordPress, Kadence, ACF | [Ver el portal](https://contraloriacesar.gov.co/web26/) |
+| [Integradoss](https://github.com/lsvdev32/Integradoss) | Sitio del semillero de investigación Integradoss (UPC) con panel administrativo. Trabajo freelance. | React, Tailwind CSS, Node.js, Express, MongoDB | [Repositorio](https://github.com/lsvdev32/Integradoss) |
+
+**Práctica guiada:** [WebShopX](https://github.com/lsvdev32/WebShopX) y [MERN-Advanced-Auth](https://github.com/lsvdev32/MERN-Advanced-Auth) los construí siguiendo cursos en video, para aprender el stack MERN.
+
+## Tecnologías que he usado en proyectos
+
 <p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,sass,js,react,tailwind,vite,express,nodejs,mongodb,github,git,postman,npm,figma&perline=16" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,nodejs,express,mysql,mongodb,wordpress,git,github&perline=13" alt="HTML, CSS, JavaScript, React, Tailwind CSS, Vite, Node.js, Express, MySQL, MongoDB, WordPress, Git y GitHub" />
 </p>
 
-<!-- Specializations -->
-## 🎯 Specializations
-- **Frontend Development:** Modern and responsive interfaces
-- **MERN Stack:** MongoDB, Express, React, Node.js
-- **UI/UX Design:** Design and implementation of intuitive interfaces
-- **Performance:** Load time optimization and user experience enhancement
-- **Authentication:** JWT implementation
-- **Architecture:** Patterns like Hexagonal Architecture
-- **Responsive Design:** Applications adaptable to all devices
+## Contacto
 
+- LinkedIn: [linkedin.com/in/luissilvadev](https://www.linkedin.com/in/luissilvadev)
+- Correo: [silvavega32@gmail.com](mailto:silvavega32@gmail.com)
+<!-- Agregar el enlace del portafolio cuando la versión nueva esté publicada:
+- Portafolio: [ENLACE]
+-->
 
+<details>
+<summary><strong>English</strong></summary>
 
-<!-- Additional Skills -->
-## 🌟 Additional Skills
-- **Languages:** Spanish (Native), English (Intermediate)
-- **Soft Skills:** Teamwork and effective communication
-- **Problem Solving:** Analytical thinking and logical problem resolution
-- **Components:** Design and development of reusable components
-- **Self-Taught:** Continuous learning and adaptation to new technologies
+### Hi, I'm Luis Silva
 
-<div align="center">
-  <i>"Passionate about creating exceptional digital experiences and staying current with the latest technologies"</i>
-</div>
+Junior frontend web developer based in Valledupar, Colombia. I like building clear, accessible interfaces and understanding the people who will use them.
 
-<div align="center">
-  
-![Profile Views](https://komarev.com/ghpvc/?username=LuisSilva32&color=blue&style=flat-square&label=Profile+Views)
+- Systems Engineering graduate from Universidad Popular del Cesar (graduation ceremony in March 2027).
+- During my internship at the Comptroller's Office of the Department of Cesar (Feb – Oct 2026) I was the sole developer of the institutional WordPress website and of a citizen request management system built with React, Node.js and MySQL.
+- I code with Claude Code as an AI assistant. Requirements, technical decisions, validation with users and deployment are my part of the work.
+- Looking for my first role as a frontend or full stack developer, remote or on-site.
 
-&copy; [lsvdev](https://github.com/lsvdev32/lsvdev32)
-</div>
+**Projects:** a citizen request management system (private code, owned by the agency; demo with sample data coming soon), the agency's website migrated to WordPress, and [Integradoss](https://github.com/lsvdev32/Integradoss), a freelance site with an admin panel for a university research group. [WebShopX](https://github.com/lsvdev32/WebShopX) and [MERN-Advanced-Auth](https://github.com/lsvdev32/MERN-Advanced-Auth) are guided practice projects built by following video courses.
 
----
+</details>
